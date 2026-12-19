@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Chakra Petch", "Titillium Web", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --color-f1-bg: #15151E;
+  --color-f1-card: #1E1E2B;
+  --color-f1-red: #E10600;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #15151E;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
